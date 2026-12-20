@@ -68,5 +68,5 @@ I'm also building new open-source engineering projects around these areas.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali_Assar-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/a-assar/)
 [![Email](https://img.shields.io/badge/Email-assar.ali%40proton.me-6D4AFF?style=flat&logo=protonmail&logoColor=white)](mailto:assar.ali@proton.me)
-[![Resume](https://img.shields.io/badge/Resume-FlowCV-2F5BEA?style=flat)](https://flowcv.com/resume/9np15evsdu)
+[![Resume](https://flowcv.com/resume/frf74qnsh43g)
 [![LeetCode](https://img.shields.io/badge/LeetCode-ali--assar-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/ali-assar/)
