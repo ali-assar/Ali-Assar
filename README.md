@@ -1,72 +1,99 @@
 # Hi, I'm Ali Assar 👋
 
-### Industrial Software Engineer
+### Software Engineer | Go, C++, Distributed Systems & Industrial Automation
 
-**Go · C/C++ · Industrial Protocols · Distributed Systems · Embedded Systems**
+I build reliable software systems at the intersection of backend engineering and industrial automation.
 
-I build software across **IT and OT environments**, with a focus on industrial automation,
-energy management, substation systems, communication protocols, and reliable distributed systems.
+My experience spans distributed backend services, industrial communication protocols, Linux-based systems, and energy management platforms.
 
-My background in **Electrical Engineering** and professional software development lets me work
-across the stack — from industrial devices and protocol communication to backend services,
-databases, messaging, and distributed architectures.
+I enjoy solving engineering problems involving concurrency, system reliability, communication, and distributed coordination.
 
 ---
 
-## ⚙️ What I Work On
+## 🛠️ Technical Focus
 
-- 🔌 **Industrial & OT Software** — Substation automation, EMS, RTUs, device integration
-- 📡 **Industrial Protocols** — IEC 61850, IEC 60870-5-101/103/104, DNP3, Modbus, SNMP, SPA
-- 🖥️ **Backend & Distributed Systems** — Go, gRPC, NATS/JetStream, Kafka, PostgreSQL, Redis
-- 🔧 **Embedded & Edge Systems** — RTU software, hardware/software integration, industrial communication
-- 🐧 **Systems Engineering** — Linux, networking, concurrency, reliability, fault recovery
-
----
-
-## 🧰 Technology
-
-**Languages**
-
-`Go` `C` `C++` `Python` `SQL`
-
-**Industrial & OT**
-
-`IEC 61850` `IEC 60870-5-101` `IEC 60870-5-103` `IEC 60870-5-104`
-`DNP3` `Modbus TCP/RTU` `SNMP` `SPA` `EMS` `Substation Automation`
-
-**Backend & Distributed Systems**
-
-`gRPC` `REST` `NATS/JetStream` `Kafka` `WebSocket`
-`PostgreSQL` `Redis` `MongoDB`
-
-**Systems & Infrastructure**
-
-`Linux` `Docker` `Kubernetes` `Git` `TCP/IP`
-
-**Observability**
-
-`Prometheus` `Grafana`
+| Area | Technologies |
+|---|---|
+| Languages | Go, C++, SQL |
+| Backend Engineering | REST, gRPC, Event-Driven Architecture |
+| Distributed Systems | NATS, NATS JetStream, Leader Election, Concurrency |
+| Databases | PostgreSQL, Redis |
+| Industrial Communication | IEC 61850, IEC 60870, DNP3, Modbus, SNMP |
+| Operating Systems | Linux, Embedded Linux, Buildroot, OpenWrt |
+| Infrastructure | Podman, Docker, Prometheus, Grafana |
 
 ---
 
-## 🏭 Current Focus
+## 🚀 Featured Engineering Projects
 
-I'm currently deepening my work in:
+### 1. NATS Leader Election
+[Repository](https://github.com/Ali-Assar/NATS-Leader-Election)
 
-- Linux systems programming and networking
-- Industrial protocol internals and observability
-- IEC 60870-5-104 and IEC 61850
-- Distributed systems and reliability
-- Embedded and edge software for industrial systems
-- OT security
+A Go library implementing distributed leader election using NATS JetStream.
 
-I'm also building new open-source engineering projects around these areas.
+**Engineering topics:**
+- Distributed coordination
+- Leader election and failover
+- Fencing and split-brain prevention
+- Health monitoring
+- Distributed system reliability
+
+### 2. Industrial Protocol Gateway
+[Repository](https://github.com/Ali-Assar/Protocol-Gateway)
+
+An industrial communication gateway focused on interoperability between industrial protocols and backend systems.
+
+**Engineering topics:**
+- IEC 61850
+- IEC 60870-5-101/104
+- Modbus TCP/RTU
+- Data acquisition and mapping
+- Industrial communication
+
+### 3. Concurrent Log Processing Service
+[Repository](https://github.com/Ali-Assar/Log-Processing-Service)
+
+A concurrent log-processing pipeline implemented in Go.
+
+**Engineering topics:**
+- Worker pools
+- Fan-in and concurrent processing
+- Backpressure
+- Context cancellation
+- Thread-safe data handling
+- Prometheus metrics
+
+### 4. School Attendance System
+[Repository](https://github.com/Ali-Assar/SchoolAttendanceSystem)
+
+A backend-oriented attendance management application with image processing and fingerprint recognition.
+
+**Engineering topics:**
+- Go backend development
+- Database design
+- Authentication
+- Image processing
+- System integration
 
 ---
 
-## 📫 Connect
+## 🏭 Professional Engineering Interests
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali_Assar-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/a-assar/)
-[![Email](https://img.shields.io/badge/Email-assar.ali%40proton.me-6D4AFF?style=flat&logo=protonmail&logoColor=white)](mailto:assar.ali@proton.me)
-[![Resume](https://img.shields.io/badge/Resume-FlowCV-2F5BEA?style=flat)](https://flowcv.com/resume/frf74qnsh43g)
-[![LeetCode](https://img.shields.io/badge/LeetCode-ali--assar-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/ali-assar/)
+- Industrial Automation & Operational Technology
+- Energy Management Systems
+- Distributed Backend Systems
+- Industrial Communication
+- Embedded Linux
+- High-Reliability Software
+
+---
+
+## 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/a-assar/)
+- [GitHub](https://github.com/Ali-Assar)
+- [Email](mailto:assar.ali@proton.me)
+
+---
+
+*Building reliable software for connected industrial and distributed systems.*
